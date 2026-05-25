@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+plotly
+pdfplumber
+pillow
+google-generativeai
+langchain
+langsmith
+langchain-google-genai
+python-dotenv
